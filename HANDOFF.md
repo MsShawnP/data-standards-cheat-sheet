@@ -82,3 +82,15 @@ Scaffold only — no logic, no tests needed.
 **Next:** Maintenance mode. Next touchpoints: dep audit (Aug 2026), DIM re-verification (Jan 2027). No active work unless the sheet expands.
 
 ---
+
+## 2026-07-27 17:51
+
+**Started from:** Shipped/maintenance since June 2026, live at lailarallc.com/standards. User asked for improve + code review + UI review.
+
+**Did:** Code+UI review (clean — no errors, no overflow, a11y solid, check-digit example verified). Fixed package.json (license ISC→MIT, stale subdomain URL → path URL). Added `:focus-visible` ring + an executive "why it matters" stakes line (names chargeback/rejection/freight cost). Deployed to full source parity in the lailara-website repo — preserved canonical + JSON-LD, shipped the previously-undeployed genuine-600 font fix, re-rendered PDF. Published via `git push` → GitHub Actions → Cloudflare (1m38s); verified live via curl. Local `npm run deploy` (WSL) failed on wrangler auth — git-push CI is the working path (see DECISIONS/FAILURES). Spawned a side task to fix/retire deploy.js.
+
+**State:** Live site fully updated and verified. Source repo: 2 commits + this wrap. Website repo: committed, pushed, deployed. Nothing broken. deploy.js fix running as an independent session.
+
+**Next:** Back to maintenance mode. Recurring items unchanged (dep audit Aug 2026, DIM re-verify Jan 2027, USPS Ground Advantage still unresolved). The deploy.js side task reports separately.
+
+---

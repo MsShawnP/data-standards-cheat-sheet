@@ -1,5 +1,15 @@
 # Failures
 
+## 2026-07-27 — Local `npm run deploy` (WSL/OpenNext) fails at the Cloudflare push
+
+**What failed:** `npm run deploy` in the lailara-website `site/` repo routes the build+deploy through WSL. The build succeeded (Next + OpenNext, 160 pages, worker bundle), but the final `wrangler deploy` died: cached wrangler OAuth token failed to refresh (`Failed to fetch auth token: 400 Bad Request`) in the non-interactive WSL shell, and no `CLOUDFLARE_API_TOKEN` was set. ~4 minutes wasted before the failure surfaced.
+
+**Fix:** Deploy via `git push origin main` instead — `.github/workflows/deploy.yml` runs the build + `wrangler deploy` on GitHub runners using the `CLOUDFLARE_API_TOKEN` GitHub secret. No local auth needed. The local script is only a fallback and needs `wsl -d Ubuntu -- wrangler login` first.
+
+**Tags:** deploy, cloudflare, wrangler, wsl, ci
+
+---
+
 ## 2026-06-11 — PowerShell `&&` chaining breaks in PS 5.1
 
 **What failed:** `cmd1 && cmd2` in PowerShell 5.1 throws `InvalidEndOfLine` — pipeline chain operators don't exist in this version.

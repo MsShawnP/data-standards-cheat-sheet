@@ -2,6 +2,7 @@
 
 **Tier:** 4 (lead-gen / reference artifact)
 **Status:** Shipped, maintenance mode — lailarallc.com/standards · All phases complete · June 11, 2026
+**Last touch:** 2026-07-27 — code+UI review pass; added exec stakes line + focus-visible ring; re-synced & deployed to source parity (incl. genuine-600 font fix)
 
 ---
 
@@ -77,7 +78,7 @@ These items were considered during build-out and decided ship-and-hold. Revisit 
 
 ## Project health — N/A items
 
-Tests, `/ce:code-review`, and `/improve` are N/A for this project — static HTML/CSS/SVG content page with no application logic to test or review.
+Tests and `/ce:code-review` are N/A for this project — static HTML/CSS/SVG content page with no application logic to test. `/improve` ran 2026-07-27 (review + a11y/content fixes; see HANDOFF).
 
 ---
 

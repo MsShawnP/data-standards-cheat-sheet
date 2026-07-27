@@ -1,5 +1,15 @@
 # Decisions
 
+## 2026-07-27 — Deploy the standards page via git push → CI, not local WSL
+
+The cheat sheet deploys as static files in the lailara-website repo (`site/public/standards/`). To publish a change: sync the assets, commit in `site/`, and `git push origin main` — GitHub Actions builds and runs `wrangler deploy` with the `CLOUDFLARE_API_TOKEN` secret.
+
+**Why:** Local `npm run deploy` routes through WSL and fails at the Cloudflare push unless wrangler is authenticated there (token expires, returns 400). The CI path keeps credentials server-side and needs no local auth. See FAILURES.md 2026-07-27.
+
+**Scope:** All future deploys of the standards page (and the rest of lailara-website).
+
+**Do not:** Rely on `npm run deploy` as the primary path. When syncing, always preserve the website-only `<head>` additions (canonical link, JSON-LD Article schema, source-of-truth comment) — they are not in the source repo and a blind copy deletes them.
+
 ## 2026-06-10 — Plain HTML/CSS over Astro
 
 Plain HTML/CSS, no build step.
