@@ -170,6 +170,17 @@ h1 {
   margin-bottom: 16px;
 }
 
+.header-stakes {
+  font-size: 16px;
+  color: var(--text-primary);
+  max-width: 660px;
+  margin-bottom: 20px;
+  padding-left: 14px;
+  border-left: 2px solid var(--red);
+}
+
+.header-stakes strong { color: var(--ink); }
+
 .verified-stamp {
   font-size: 13px;
   font-weight: 600;
