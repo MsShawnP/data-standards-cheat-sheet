@@ -101,6 +101,13 @@
 
 html { font-size: 16px; scroll-behavior: smooth; }
 
+/* Visible keyboard focus for all interactive elements (branded navy ring) */
+a:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
+  border-radius: var(--border-radius);
+}
+
 body {
   background-color: var(--canvas);
   color: var(--text-primary);

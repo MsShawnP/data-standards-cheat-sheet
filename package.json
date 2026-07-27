@@ -1,7 +1,7 @@
 {
   "name": "data-standards-cheat-sheet",
   "version": "1.0.0",
-  "description": "**Live:** https://standards.lailarallc.com",
+  "description": "One-page reference for specialty food data standards — GTIN, GDSN, retailer item setup, and freight class. Live: https://lailarallc.com/standards",
   "main": "index.js",
   "scripts": {
     "pdf": "node scripts/render.js pdf",
@@ -14,7 +14,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "type": "commonjs",
   "bugs": {
     "url": "https://github.com/MsShawnP/data-standards-cheat-sheet/issues"
