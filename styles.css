@@ -47,6 +47,7 @@
   --gridline:        #d9d9d9;
   --reference:       #666666;
   --disabled:        #b3b3b3;
+  --london-95:       #f2f2f2;  /* DS soft card surface */
   --ink:             #0d0d0d;
 
   /* Chicago accent blue */
@@ -216,7 +217,7 @@ h1 {
   padding: 5px 12px;
   border: 1px solid var(--navy-light);
   border-radius: var(--border-radius);
-  background: white;
+  background: var(--london-95);
   transition: background 150ms ease, color 150ms ease;
 }
 
@@ -465,7 +466,7 @@ p.footnote {
 .formula-block {
   font-family: var(--font-sans);
   font-size: 15px;
-  background: white;
+  background: var(--london-95);
   border: 1px solid var(--gridline);
   border-radius: var(--border-radius);
   padding: 12px 16px;
