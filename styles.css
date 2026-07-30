@@ -167,14 +167,14 @@ h1 {
 .header-description {
   font-size: 17px;
   color: var(--text-secondary);
-  max-width: 660px;
+  max-width: var(--ll-body-max-width, 720px);
   margin-bottom: 16px;
 }
 
 .header-stakes {
   font-size: 16px;
   color: var(--text-primary);
-  max-width: 660px;
+  max-width: var(--ll-body-max-width, 720px);
   margin-bottom: 20px;
   padding-left: 14px;
   border-left: 2px solid var(--red);
@@ -277,7 +277,7 @@ h3 {
   margin-bottom: 12px;
 }
 
-p { margin-bottom: 16px; max-width: 660px; }
+p { margin-bottom: 16px; max-width: var(--ll-body-max-width, 720px); }
 
 /* ==========================================================================
    Tables
