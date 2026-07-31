@@ -2,7 +2,7 @@
 
 **Tier:** 4 (lead-gen / reference artifact)
 **Status:** Shipped, maintenance mode — lailarallc.com/standards · All phases complete · June 11, 2026
-**Last touch:** 2026-07-27 — code+UI review pass; added exec stakes line + focus-visible ring; re-synced & deployed to source parity (incl. genuine-600 font fix)
+**Last touch:** 2026-07-31 — review sweep (/improve → ce codereview → ui review); fixed unbranded in-prose links (base a{} navy) + dead-CSS/metadata cleanups; added review.yaml; deployed styles.css to source parity (also shipped undeployed London-95 + ll-body-max-width commits) + re-rendered PDF; verified live
 
 ---
 

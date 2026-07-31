@@ -94,3 +94,17 @@ Scaffold only — no logic, no tests needed.
 **Next:** Back to maintenance mode. Recurring items unchanged (dep audit Aug 2026, DIM re-verify Jan 2027, USPS Ground Advantage still unresolved). The deploy.js side task reports separately.
 
 ---
+
+## 2026-07-31
+
+**Started from:** Shipped/maintenance, live at lailarallc.com/standards. User ran the review sweep: /improve → ce codereview → ui review, then deploy.
+
+**Did:** Review sweep — all three passes clean except one real UI finding. /improve: applied 2 nice-to-have cleanups (removed dead `.diagram-placeholder` CSS; package.json metadata — dropped phantom `main:index.js`, filled author/keywords). ce codereview: 0 findings on the cleanup diff. ui review: scaffolded `review.yaml` (first time — base_url live /standards, DOM/layout/design-system checks), ran ui-review-skill against the live site → 15 pass / 2 fail / 3 warn. The one real finding: in-prose links had no color rule and rendered UA-default blue (#0000ee); fixed with a base `a{}` navy rule (component links keep their color via specificity; verified all 5 in-prose links → var(--navy) on local render). The other 4 flags were tool artifacts — grounded on the live page: h1+tr "overflows" are exactly 2px vertical (the tool's MIN_OVERFLOW_PX floor) from normal text descenders with zero horizontal break; typeface WARN is a `[class*="title"]` substring match on `.brand-subtitle` (deliberately sans, excluded in review.yaml); staleness N/A for a single static page. Committed source `4bf0d0b`, pushed.
+
+**Deploy:** Discovered deployed CSS lagged source by 2 prior committed-but-undeployed commits (1bd4598 London-95 backgrounds, 48fd3c1 --ll-body-max-width prose widths) on top of this sweep's 2 changes. Synced styles.css to full source parity + re-rendered PDF (472 KB) into lailara-website `site/public/standards/`; index.html untouched (canonical/JSON-LD head additions preserved). Website commit `eceda4e`, pushed → GitHub Actions (opennext build → wrangler deploy) succeeded first run. Verified live via curl: navy link rule, London-95, ll-body-max-width (3×) all present, `.diagram-placeholder` gone, PDF 200/application-pdf.
+
+**State:** Both repos clean and in sync with origin. Live site fully updated and verified. New in source repo: `review.yaml` (ui-review config) + `/screenshots/` gitignored. Nothing broken.
+
+**Next:** Maintenance mode. Recurring items unchanged (dep audit Aug 2026, DIM re-verify Jan 2027, USPS Ground Advantage unresolved). `review.yaml` now exists, so future ui-review runs skip the scaffold step.
+
+---
