@@ -2,7 +2,6 @@
   "name": "data-standards-cheat-sheet",
   "version": "1.0.0",
   "description": "One-page reference for specialty food data standards — GTIN, GDSN, retailer item setup, and freight class. Live: https://lailarallc.com/standards",
-  "main": "index.js",
   "scripts": {
     "pdf": "node scripts/render.js pdf",
     "pdf:gate1": "node scripts/render.js gate1",
@@ -12,8 +11,15 @@
     "type": "git",
     "url": "git+https://github.com/MsShawnP/data-standards-cheat-sheet.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "gtin",
+    "gdsn",
+    "freight-class",
+    "nmfc",
+    "specialty-food",
+    "retail-compliance"
+  ],
+  "author": "Lailara LLC",
   "license": "MIT",
   "type": "commonjs",
   "bugs": {

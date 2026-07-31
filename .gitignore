@@ -22,6 +22,9 @@ package-lock.json
 # Generated build artifacts
 dist/screenshots/
 
+# ui-review-skill output
+/screenshots/
+
 # IDE
 .idea/
 .vscode/

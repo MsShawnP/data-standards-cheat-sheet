@@ -102,6 +102,13 @@
 
 html { font-size: 16px; scroll-behavior: smooth; }
 
+/* Content links carry the brand navy. Component links (.toc a, .tool-link,
+   .site-footer a, .pdf-link) set their own color and win on specificity;
+   this base rule only reaches the in-prose links, which previously fell back
+   to the UA default blue (#0000ee). */
+a { color: var(--navy); }
+a:hover { color: var(--navy-hover); }
+
 /* Visible keyboard focus for all interactive elements (branded navy ring) */
 a:focus-visible {
   outline: 2px solid var(--navy);
@@ -373,24 +380,6 @@ dd { font-size: 15px; color: var(--text-primary); }
   border-left-color: var(--navy-light);
   background: var(--status-info-bg);
   color: var(--navy);
-}
-
-/* ==========================================================================
-   Diagram placeholder
-   ========================================================================== */
-
-.diagram-placeholder {
-  width: 100%;
-  min-height: 180px;
-  background: white;
-  border: 1px dashed var(--gridline);
-  border-radius: var(--border-radius);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--disabled);
-  font-size: 13px;
-  margin: 24px 0;
 }
 
 /* ==========================================================================

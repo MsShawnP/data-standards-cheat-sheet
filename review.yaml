@@ -1,0 +1,48 @@
+project: data-standards-cheat-sheet
+base_url: https://lailarallc.com
+
+routes:
+  - path: /standards
+    name: Data Standards Cheat Sheet
+
+forbidden_content:
+  - pattern: "TODO|FIXME|HACK|XXX"
+    severity: warning
+    reason: Dev markers in production source
+  - pattern: "password\\s*=|api_key\\s*=|secret\\s*="
+    severity: fail
+    reason: Possible hardcoded credentials
+    exclude:
+      - "*.md"
+
+dom_checks:
+  - route: /standards
+    elements:
+      - selector: header.site-header h1
+        label: Page title present
+      - selector: nav.toc
+        label: Table of contents present
+      - selector: "section#identification"
+        label: Part 1 — Identification present
+      - selector: "section#syndication"
+        label: Part 2 — Syndication present
+      - selector: "section#retailers"
+        label: Part 3 — Retailer Quick-Reference present
+      - selector: "section#compliance"
+        label: Part 4 — Compliance Horizon present
+      - selector: "section#logistics"
+        label: Part 5 — Logistics Numbers present
+      - selector: footer.site-footer
+        label: Footer present
+
+layout:
+  - route: /standards
+    checks:
+      - name: No horizontal scroll
+        assert: no_horizontal_scroll
+
+# .brand-subtitle is a deliberately sans-serif eyebrow label; the heading-font
+# audit mis-classifies it because its class contains "title" ([class*="title"]).
+design_system:
+  exclude_selectors:
+    - ".brand-subtitle"
