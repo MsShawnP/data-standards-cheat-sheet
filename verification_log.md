@@ -216,6 +216,18 @@ Note: gs1.org/standards/id-keys/sscc returned 403 on direct fetch (consistent wi
 
 ---
 
+# Part 4 — Compliance Horizon
+
+Last updated: July 31, 2026
+
+| Claim | Source | Date | Confidence |
+|---|---|---|---|
+| FSMA 204 compliance date July 20, 2028 — FDA extended the original January 20, 2026 date by ~30 months via its own rulemaking (compliance date extension) | federalregister.gov/documents/2025/08/07/2025-14967 ("Requirements for Additional Traceability Records for Certain Foods: Compliance Date Extension", 90 FR 38084; Docket No. FDA-2014-N-0053) — directly fetched July 31, 2026. Prior "Congressional directive" attribution was wrong and removed from index.html §4. | July 31, 2026 | **Primary source** |
+| GS1 Sunrise 2027: industry readiness milestone (not a government mandate); linear UPC remains valid after 2027; dual-marking until 90% of POS can scan GS1-compliant 2D | gs1us.org/industries-and-insights/by-topic/sunrise-2027 (directly fetched July 31, 2026 — confirms milestone framing) · dual-marking/90% threshold per GS1 US 2D barcode guidance | July 31, 2026 | Corroborated secondary |
+| Major retailers (incl. Walmart, Target, Kroger) publicly committed to 2D-capable POS under Sunrise 2027 | GS1 US Sunrise 2027 program materials; specific retailer count not verifiable — prior "over 60 major retailers" figure removed from index.html §4 as unsourced | July 31, 2026 | Corroborated secondary |
+
+---
+
 ## Source confidence definitions
 
 | Level | Definition |
