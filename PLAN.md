@@ -103,3 +103,13 @@ Tests and `/ce:code-review` are N/A for this project — static HTML/CSS/SVG con
 - [x] Gate PDF or fully open — RESOLVED: fully open, plain download link; email gate deferred until Buttondown is wired (see DECISIONS.md)
 - [x] EDI document-type section — RESOLVED: ship-and-hold, moved to future expansion (June 13, 2026)
 - [x] Refresh cadence commitment — RESOLVED: no quarterly commitment, event-driven maintenance (June 13, 2026)
+
+---
+
+## Improvement History
+
+### 2026-09-23 — Audit (health check only)
+- **Findings:** 1 critical, 5 important, 5 nice-to-have
+- **Top concerns:** Live lailarallc.com/standards lags origin/main — the e60c22e content fixes (Jul 31) were never deployed, so the live page still shows the wrong TiHi example (14x5=70 vs 12x6=72 called "identical"), FSMA 204 credited to "Congressional directive" with the FR doc number labeled as the docket, and the unverified "over 60 major retailers" claim (confirmed via curl). Content issues on HEAD: GLN row says to "register GLNs via GEPIR" (a lookup service, not registration); KeHE row says the each needs its own GTIN-14 (ITF-14), contradicting Part 1; Whole Foods "13-digit barcode" claim has no verification_log entry; FSMA 204 CTE list omits transformation. Workflow files stale (HANDOFF header 2026-06-13, dep audit overdue since 2026-08-10). Manual security/code/content pass replaced the automated /security-review, /ce:review and data-science-reviewer.
+- **Action taken:** Audit only — no fixes this session
+- **Next review:** 2026-12-22
