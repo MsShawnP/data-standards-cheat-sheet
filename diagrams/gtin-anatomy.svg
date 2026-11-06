@@ -94,7 +94,7 @@
   <!-- Prefix length note -->
   <text font-family="'Source Sans 3','Helvetica Neue',Arial,sans-serif"
         font-size="10" font-style="italic" fill="#595959"
-        x="268" y="101" text-anchor="middle">6–10 digits; 6 shown</text>
+        x="268" y="101" text-anchor="middle">6-10 digits; 6 shown</text>
 
   <!-- ────────────────────────────────────────────────────────────
        ROW 2 — padded GTIN-12, indicator 0
@@ -103,7 +103,7 @@
 
   <text font-family="'Source Sans 3','Helvetica Neue',Arial,sans-serif"
         font-size="11" fill="#595959" x="400" y="117" text-anchor="middle">
-    00614140000099 · padded GTIN-12 — see callout
+    00614140000099 · padded GTIN-12 (see callout)
   </text>
 
   <!-- Indicator: digit 0, warn (orange border, light orange fill) -->
@@ -178,7 +178,7 @@
   <!-- Row 2 note -->
   <text font-family="'Source Sans 3','Helvetica Neue',Arial,sans-serif"
         font-size="10" fill="#595959" x="400" y="192" text-anchor="middle">
-    Indicator &apos;0&apos; — zero-padded GTIN-12 or GTIN-13; not a true GTIN-14. Adding zeros to a shorter GTIN does not create a new identifier.
+    Indicator &apos;0&apos;: zero-padded GTIN-12 or GTIN-13; not a true GTIN-14. Adding zeros to a shorter GTIN does not create a new identifier.
   </text>
 
   <!-- Footer -->
