@@ -500,8 +500,7 @@ p.footnote {
   @page {
     size: letter;
     margin: 0.6in;
-    @bottom-left { content: "Lailara LLC · lailarallc.com"; font-size: 9pt; color: #595959; }
-    @bottom-right { content: counter(page); font-size: 9pt; color: #595959; }
+    /* scripts/render.js prints the footer; a footer here would print on top of it. */
   }
 
   body {
