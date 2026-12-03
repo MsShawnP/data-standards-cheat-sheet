@@ -108,3 +108,13 @@ Scaffold only — no logic, no tests needed.
 **Next:** Maintenance mode. Recurring items unchanged (dep audit Aug 2026, DIM re-verify Jan 2027, USPS Ground Advantage unresolved). `review.yaml` now exists, so future ui-review runs skip the scaffold step.
 
 ---
+
+## 2026-12-02 20:29
+
+**Did:** Corrected the Syndigo, 1WorldSync and Kroger facts (`d88b96c`). Removed the `@page` footer from styles.css, since render.js prints it (`d877bd2`). Both are live at lailarallc.com/standards.
+
+**State:** PDF has 21 pages (was 20); page 7 is nearly empty. Footer date stays "Verified June 2026" (Shawn). To render in a worktree, set NODE_PATH to the main checkout's node_modules.
+
+**Next:** Decide whether to close the page 7 gap. `pdf:gate1` output now has no footer.
+
+---
