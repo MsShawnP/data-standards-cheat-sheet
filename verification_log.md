@@ -83,7 +83,9 @@ Last updated: June 11, 2026
 | Pricing: not publicly available | salsify.com/pxm/gdsn — no pricing information on page | June 11, 2026 | **Primary source** (confirmed absence) |
 | ~~56,000+ GTINs created; 500+ unique destinations~~ | Web search-result snippet — salsify.com/pxm/gdsn did NOT contain this figure | — | **REMOVED** — stat appeared in search-result text only; excluded per sourcing discipline |
 
-### 1WorldSync (now Syndigo)
+### 1WorldSync (owned by Syndigo)
+
+Updated December 2, 2026: the rows below are the June 2026 record. The page now says both platforms run, per the sources in lailarallc.com/blog/syndigo-vs-1worldsync. Kroger retail-vendors page, Syndigo announcement and integration FAQ re-read December 2. The owner read the GS1 pool list (a fetch from here got 403), the release notes and the change-of-pool policy. Kroger VIP closing date carried from the post's cited supplier letter.
 
 | Claim | Source | Date | Confidence |
 |---|---|---|---|

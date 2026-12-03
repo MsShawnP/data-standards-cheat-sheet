@@ -224,7 +224,7 @@
       </div>
 
       <h3>Data pool providers</h3>
-      <p>A GDSN data pool is the GS1-certified intermediary that validates your item record and routes it to retail and distributor recipients. Kroger's Item API (KIA) requires brands to choose from three named providers; other retailers accept any GS1-certified pool.</p>
+      <p>A GDSN data pool is the GS1-certified intermediary that validates your item record and routes it to retail and distributor recipients. Kroger's Item API (KIA) requires brands to choose from three named providers. GS1 lists 45 certified pools, including Salsify, Commport and iTradeNetwork in North America.</p>
 
       <div class="table-wrapper">
         <table>
@@ -238,9 +238,9 @@
           </thead>
           <tbody>
             <tr>
-              <td><strong>Syndigo</strong><br><span style="font-size:12px;color:var(--text-secondary)">Acquired 1WorldSync, September 2025</span></td>
-              <td>GS1-certified; dominant US pool post-acquisition: 97% of US GLNs, covers 90% of top 20 US retailers. Pre-merger legacy pool publication success rates ran ~70%; Syndigo claims 90%.</td>
-              <td><strong>Kroger Our Brands and Harris Teeter</strong> suppliers must use Syndigo. No other retailer-specific mandates publicly documented.</td>
+              <td><strong>Syndigo</strong><br><span style="font-size:12px;color:var(--text-secondary)">Announced 1WorldSync purchase September 3, 2025</span></td>
+              <td>GS1-certified. By Syndigo's own figures, the combined pool holds 97% of US GLNs and the company serves 90% of the top 20 US retailers. Syndigo claims a 90% publication success rate and says some long-established pools manage 70% or less; it does not define success.</td>
+              <td><strong>Kroger Our Brands and Harris Teeter</strong> items must for now go through Syndigo (general merchandise and floral excepted). No other retailer-specific mandates publicly documented.</td>
               <td class="gotcha">Varies: structured as revenue-based, SKU-count, or per-recipient tiers depending on contract. Precise pricing not publicly available.</td>
             </tr>
             <tr>
@@ -250,15 +250,15 @@
               <td class="gotcha">Not publicly available.</td>
             </tr>
             <tr>
-              <td><strong>1WorldSync</strong><br><span style="font-size:12px;color:var(--text-secondary)">Now Syndigo</span></td>
-              <td>Absorbed by Syndigo, September 2025. Syndigo describes the migration as phased, with no public dates. Existing 1WorldSync contracts honored per Syndigo's stated commitments.</td>
-              <td>Still listed as a separate Kroger KIA certified provider in the April 2025 FAQ. Kroger had not publicly updated the FAQ to reflect the consolidation as of June 2026.</td>
-              <td class="gotcha">Not applicable post-acquisition. Renewal conversations now happen with Syndigo.</td>
+              <td><strong>1WorldSync</strong><br><span style="font-size:12px;color:var(--text-secondary)">Owned by Syndigo</span></td>
+              <td>Still runs as its own platform: GS1 lists 1WorldSync Item Management separately from Syndigo, and it shipped monthly releases through September 2026. Syndigo calls the integration phased and has published no migration date for item data. Existing 1WorldSync contracts honored per Syndigo's stated commitments.</td>
+              <td>Kroger: one of three KIA certified providers. Kroger says the acquisition does not change that.</td>
+              <td class="gotcha">Not publicly available. Syndigo says no immediate pricing changes are planned.</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="footnote">Sources: Syndigo acquisition and pool stats: syndigo.com/news/syndigo-acquires-1worldsync/; syndigo.com/blog/legacy-gdsn-challenges/ &middot; Salsify GDSN pool: salsify.com/pxm/gdsn (accessed June 2026) &middot; Pricing model shape: SPS Commerce (spscommerce.com/community/articles/gdsn-data-synchronization) &middot; Kroger certified providers: KIA FAQ (thekrogerco.com, April 3, 2025) &middot; Harris Teeter mandate: thekrogerco.com/vendor-suppliers/vendors/retail-vendors/ (June 2026; see <a href="https://lailarallc.com/blog/syndigo-vs-1worldsync">acquisition context</a>) &middot; 1WorldSync integration timeline: syndigo.com/1worldsync/syndigo-1worldsync-integration-faq/</p>
+      <p class="footnote">Sources: Syndigo acquisition and pool stats: syndigo.com/news/syndigo-acquires-1worldsync/; syndigo.com/blog/legacy-gdsn-challenges/ &middot; Salsify GDSN pool: salsify.com/pxm/gdsn (accessed June 2026) &middot; Pricing model shape: SPS Commerce (spscommerce.com/community/articles/gdsn-data-synchronization) &middot; Kroger certified providers: KIA FAQ (thekrogerco.com, April 3, 2025) &middot; Harris Teeter mandate: thekrogerco.com/vendor-suppliers/vendors/retail-vendors/ (December 2026; see <a href="https://lailarallc.com/blog/syndigo-vs-1worldsync">acquisition context</a>) &middot; 1WorldSync integration and pricing: syndigo.com/1worldsync/syndigo-1worldsync-integration-faq/ &middot; 1WorldSync releases: community.syndigo.com (Item Management release notes) &middot; Certified pools: gs1.org/services/gdsn/certified-data-pools-list (December 2026)</p>
 
       <h3>The rejection attributes that matter</h3>
       <p>GDSN validates format and presence, not accuracy. The errors below either block publication immediately (visible, fixable before any product ships) or pass validation but generate chargebacks once the item is in distribution (silent, cumulative). The silent errors cost more. See the full <a href="https://lailarallc.com/blog/gdsn-attribute-errors-retailer-rejection">GDSN rejection attribute breakdown</a> for worked examples and cost context.</p>
@@ -429,16 +429,16 @@
             </tr>
             <tr>
               <td><strong>Kroger</strong></td>
-              <td>Kroger Item API (KIA)<br><span style="font-size:12px;color:var(--text-secondary)">Certified providers: Syndigo, Salsify, 1WorldSync &middot; legacy VIP mid-phase-out</span></td>
+              <td>Kroger Item API (KIA)<br><span style="font-size:12px;color:var(--text-secondary)">Certified providers: Syndigo, Salsify, 1WorldSync &middot; legacy VIP closed April 1, 2026</span></td>
               <td>Consumer unit GTIN via certified provider syndication (Syndigo / Salsify / 1WorldSync)</td>
               <td>Consumer unit (each)</td>
-              <td class="gotcha">Kroger no longer has one front door: new items now syndicate through one of three certified providers (Syndigo, Salsify, 1WorldSync) via the Kroger Item API, the legacy VIP portal is mid-phase-out, and Our Brands / Harris Teeter items can only go through Syndigo.</td>
+              <td class="gotcha">Kroger no longer has one front door: new items now syndicate through one of three certified providers (Syndigo, Salsify, 1WorldSync) via the Kroger Item API, access to the legacy VIP portal ended April 1, 2026, and Our Brands / Harris Teeter items can for now go only through Syndigo (general merchandise and floral excepted).</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p style="font-size:12px;color:var(--text-secondary);margin-top:12px;margin-bottom:4px"><em>Retailer systems verified June 2026. These get renamed; check before relying.</em></p>
-      <p class="footnote">Sources: Walmart: Supplier One HelpDocs (supplierone.helpdocs.io, confirmed via search-result text, June 2026) &middot; Costco: Vendor Hub (hub.costco.com) &middot; Whole Foods Market: vip.wholefoods.com; grocerycentral.amazon.com (US portals confirmed; content login-gated) &middot; UNFI: 1WorldSync UNFI GDSN FAQ (updated 2024-02-19) &middot; KeHE: KeHE AOM &amp; GTIN Requirements, corroborated via Presence Marketing (pmidpi.com), 2025 &middot; Kroger: KIA FAQ (thekrogerco.com, April 3, 2025); thekrogerco.com/vendor-suppliers/vendors/retail-vendors/ (June 2026)</p>
+      <p style="font-size:12px;color:var(--text-secondary);margin-top:12px;margin-bottom:4px"><em>Retailer systems verified June 2026; Kroger rechecked December 2026. These get renamed; check before relying.</em></p>
+      <p class="footnote">Sources: Walmart: Supplier One HelpDocs (supplierone.helpdocs.io, confirmed via search-result text, June 2026) &middot; Costco: Vendor Hub (hub.costco.com) &middot; Whole Foods Market: vip.wholefoods.com; grocerycentral.amazon.com (US portals confirmed; content login-gated) &middot; UNFI: 1WorldSync UNFI GDSN FAQ (updated 2024-02-19) &middot; KeHE: KeHE AOM &amp; GTIN Requirements, corroborated via Presence Marketing (pmidpi.com), 2025 &middot; Kroger: KIA FAQ (thekrogerco.com, April 3, 2025); thekrogerco.com/vendor-suppliers/vendors/retail-vendors/ (December 2026); Kroger supplier letter, February 26, 2026 (VIP dates)</p>
 
       <div class="section-tools">
         <a href="https://preflight.lailarallc.com" class="tool-link">Item Setup Pre-flight →</a>
